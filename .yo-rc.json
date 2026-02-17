@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.14.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "evangadi-forum-ui",
+    "libraryId": "60369ef9-bd29-45ef-806c-e600b4d94d81",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "evangadi-forum-ui",
+    "solutionShortDescription": "evangadi-forum-ui description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

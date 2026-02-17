@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "evangadi-forum-ui-client-side-solution",
+    "id": "60369ef9-bd29-45ef-806c-e600b4d94d81",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "evangadi-forum-ui description"
+      },
+      "longDescription": {
+        "default": "evangadi-forum-ui description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "evangadi-forum-ui Feature",
+        "description": "The feature that activates elements of the evangadi-forum-ui solution.",
+        "id": "066810ea-78c8-47bf-aa1d-753e6419a7b6",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/evangadi-forum-ui.sppkg"
+  }
+}

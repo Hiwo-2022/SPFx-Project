@@ -1,0 +1,229 @@
+@import "~@fluentui/react/dist/sass/References.scss";
+
+.evaForum {
+  overflow: hidden;
+  padding: 1em;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  .commandBar {
+    margin-bottom: 20px;
+  }
+
+  .pageTitle {
+    font-weight: 600;
+    color: "[theme:themePrimary, default: #0078d4]";
+  }
+
+  // Questions List Styles
+  .questionsList {
+    .searchBox {
+      flex: 1;
+      max-width: 500px;
+    }
+
+    .filterDropdown {
+      min-width: 150px;
+    }
+
+    .questionCard {
+      background: "[theme:white, default: #ffffff]";
+      border: 1px solid "[theme:neutralLight, default: #edebe9]";
+      border-radius: 8px;
+      padding: 20px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+
+      &:hover {
+        border-color: "[theme:themePrimary, default: #0078d4]";
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transform: translateY(-2px);
+      }
+    }
+
+    .questionTitle {
+      color: "[theme:themePrimary, default: #0078d4]";
+      font-weight: 600;
+      margin: 0;
+    }
+
+    .questionDescription {
+      color: "[theme:bodyText, default: #323130]";
+      line-height: 1.6;
+    }
+
+    .voteBadge,
+    .answerBadge {
+      background: "[theme:neutralLighter, default: #f3f2f1]";
+      padding: 4px 12px;
+      border-radius: 16px;
+      font-size: 14px;
+      color: "[theme:neutralPrimary, default: #323130]";
+    }
+
+    .categoryBadge {
+      background: "[theme:themeLighter, default: #deecf9]";
+      color: "[theme:themePrimary, default: #0078d4]";
+      padding: 4px 12px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .tag {
+      background: "[theme:neutralLighter, default: #f3f2f1]";
+      color: "[theme:neutralSecondary, default: #605e5c]";
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+
+    .metadata {
+      color: "[theme:neutralSecondary, default: #605e5c]";
+    }
+  }
+
+  // Question Detail Styles
+  .questionDetail {
+    .questionContent {
+      flex: 1;
+    }
+
+    .actionButtons {
+      button {
+        min-width: 80px;
+      }
+    }
+
+    .voteSection {
+      min-width: 60px;
+      padding: 10px;
+      background: "[theme:neutralLighter, default: #f3f2f1]";
+      border-radius: 8px;
+
+      button {
+        color: "[theme:themePrimary, default: #0078d4]";
+      }
+    }
+
+    .voteCount {
+      font-weight: 600;
+      color: "[theme:themePrimary, default: #0078d4]";
+      margin: 8px 0;
+    }
+
+    .answerCard {
+      background: "[theme:white, default: #ffffff]";
+      border: 1px solid "[theme:neutralLight, default: #edebe9]";
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+
+    .answerContent {
+      flex: 1;
+    }
+
+    .answerText {
+      color: "[theme:bodyText, default: #323130]";
+      line-height: 1.6;
+      white-space: pre-wrap;
+    }
+
+    .noAnswers {
+      text-align: center;
+      padding: 40px;
+      background: "[theme:neutralLighter, default: #f3f2f1]";
+      border-radius: 8px;
+    }
+  }
+
+  // Form Styles
+  .askQuestionForm,
+  .addAnswerForm {
+    max-width: 800px;
+
+    .questionReference {
+      background: "[theme:neutralLighter, default: #f3f2f1]";
+      padding: 15px;
+      border-radius: 8px;
+      margin: 10px 0;
+
+      .label {
+        color: "[theme:neutralSecondary, default: #605e5c]";
+        margin-bottom: 5px;
+      }
+    }
+  }
+
+  // Admin Panel Styles
+  .adminPanel {
+    .tagsGrid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .tagItem {
+      background: "[theme:white, default: #ffffff]";
+      border: 1px solid "[theme:neutralLight, default: #edebe9]";
+      border-radius: 8px;
+      padding: 15px;
+      transition: all 0.2s ease;
+
+      &:hover {
+        border-color: "[theme:themePrimary, default: #0078d4]";
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+    }
+
+    .tagName {
+      font-weight: 600;
+      color: "[theme:themePrimary, default: #0078d4]";
+    }
+
+    .deleteButton {
+      color: "[theme:red, default: #a4262c]";
+
+      &:hover {
+        background: "[theme:redDark, default: #8a1c1c]";
+        color: white;
+      }
+    }
+  }
+}
+
+.welcome {
+  text-align: center;
+}
+
+.welcomeImage {
+  width: 100%;
+  max-width: 420px;
+}
+
+.links {
+  a {
+    text-decoration: none;
+    color: "[theme:link, default:#03787c]";
+    color: var(--link);
+
+    &:hover {
+      text-decoration: underline;
+      color: "[theme:linkHovered, default: #014446]";
+      color: var(--linkHovered);
+    }
+  }
+}
